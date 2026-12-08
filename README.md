@@ -1,5 +1,9 @@
 # Chromatin-informed TF biomarkers in TNBC: an independent bioinformatics replication
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24979381.svg)](https://doi.org/10.5281/zenodo.24979381)
+
+Release v1.0 is archived at Zenodo: https://doi.org/10.5281/zenodo.24979381
+
 Code, internal analysis plan and results for:
 
 > Abu Owida H., Alsarhan A., Banat M., Al-Fraihat D., Algarni A. *Integrative bioinformatics analysis of chromatin-informed transcription-factor biomarkers in triple-negative breast cancer: An independent replication study.* (2026).
